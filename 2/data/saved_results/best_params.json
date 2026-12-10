@@ -27,5 +27,9 @@
   "model__learning_rate": 0.1,
   "model__max_depth": 3,
   "model__n_estimators": 200
+ },
+ "Gradient boosting (balanced)": {
+  "model__max_depth": 2,
+  "model__n_estimators": 100
  }
 }
