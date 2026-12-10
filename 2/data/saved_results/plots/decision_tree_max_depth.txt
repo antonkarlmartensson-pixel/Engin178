@@ -1,0 +1,1 @@
+Decision tree, max_depth: tested ['1', '2', '3', '6', '10', 'None']. Best = 2; values within 1 SD of the best: ['2', '3']

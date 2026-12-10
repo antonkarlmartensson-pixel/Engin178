@@ -1,0 +1,1 @@
+Gradient Boosting (histogram), learning_rate: tested ['0.05', '0.1']. Best = 0.05; values within 1 SD of the best: ['0.05', '0.1']

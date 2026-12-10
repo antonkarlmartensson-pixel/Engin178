@@ -1,0 +1,1 @@
+Gradient Boosting (classic), max_depth: tested ['1', '2', '3']. Best = 3; values within 1 SD of the best: ['1', '2', '3']
