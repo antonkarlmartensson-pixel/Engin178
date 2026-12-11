@@ -1,1 +1,0 @@
-Decision tree, min_samples_leaf: tested ['1', '10', '30']. Best = 1; values within 1 SD of the best: ['1', '10', '30']

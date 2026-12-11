@@ -1,1 +1,0 @@
-Gradient Boosting (classic), learning_rate: tested ['0.01', '0.05', '0.1']. Best = 0.1; values within 1 SD of the best: ['0.01', '0.05', '0.1']

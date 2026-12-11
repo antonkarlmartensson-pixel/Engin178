@@ -1,1 +1,0 @@
-Random forest, max_features: tested ['0.5', 'sqrt']. Best = sqrt; values within 1 SD of the best: ['0.5', 'sqrt']

@@ -1,1 +1,0 @@
-Decision tree, min_samples_split: tested ['2', '10']. Best = 2; values within 1 SD of the best: ['2', '10']

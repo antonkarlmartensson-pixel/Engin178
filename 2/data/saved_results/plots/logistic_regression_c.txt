@@ -1,1 +1,0 @@
-Logistic Regression, C: tested ['0.001', '0.01', '0.1', '1', '10', '100', '1000']. Best = 1000; values within 1 SD of the best: ['0.1', '1', '10', '100', '1000']
