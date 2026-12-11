@@ -5,9 +5,7 @@
  },
  "Decision tree": {
   "model__class_weight": "balanced",
-  "model__max_depth": 2,
-  "model__min_samples_leaf": 1,
-  "model__min_samples_split": 2
+  "model__max_depth": 2
  },
  "Random forest": {
   "model__max_features": "sqrt",
@@ -15,8 +13,8 @@
   "model__n_estimators": 250
  },
  "AdaBoost": {
-  "model__learning_rate": 0.5,
-  "model__n_estimators": 100
+  "model__learning_rate": 0.01,
+  "model__n_estimators": 300
  },
  "Gradient Boosting (histogram)": {
   "model__learning_rate": 0.05,
